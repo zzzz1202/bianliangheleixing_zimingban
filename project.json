@@ -1,7 +1,7 @@
 {
   "name": "变量和类型 💻",
   "description": "学习如何将数字、文本等存储在计算机中，并且能够通过“名字”调用它们。",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "main": "main",
   "input": "src",
   "output": "out",
